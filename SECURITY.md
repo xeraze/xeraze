@@ -1,9 +1,5 @@
 # Security Policy
 
-## About this repository
-
-Profile README repository - it only contains the README rendered on the GitHub profile page. There is no executable code here.
-
 ## Supported Versions
 
 Only the latest code on the default branch receives security fixes. Older versions, forks and archived copies are provided as-is.
